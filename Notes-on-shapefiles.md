@@ -67,9 +67,6 @@ LADCO | Cruise_Emissions | MultiPolygon | TOTEMIS | not included in package
 
 ## 2017
 
-12US2: us12k_444x336
-12US3: us12k_516x444
-
 Directory (emiss_shp2017) | Name | Geom Type | Attribute | Notes
 -- | -- | -- | -- | --
 Census | cb_2017_us_county_500k | MultiPolygon
